@@ -2,7 +2,7 @@
 
 ## Data Availability
 
-The data analysed in this study are publicly available from the Open Energy Data Initiative repository as OEDI submission 6179, released under a CC-BY 4.0 licence. The present study uses the Altamonte main floating photovoltaic site and derives the prediction target from the four inverter-level AC power channels. The exact preprocessing contract and field mapping are provided in this repository.
+The data analysed in this study are from the High-Resolution Floating Solar PV Data dataset in Open Energy Data Initiative submission 6179, released under a CC BY 4.0 licence. The dataset is available at https://data.openei.org/submissions/6179 with DOI https://doi.org/10.25984/2441306. The present study uses the Altamonte main floating photovoltaic site and derives the prediction target from the four inverter-level AC power channels. The exact preprocessing contract and field mapping are provided in this repository.
 
 ## Code Availability
 

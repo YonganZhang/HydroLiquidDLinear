@@ -8,6 +8,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Data](https://img.shields.io/badge/Data-OEDI%206179-blue)](https://data.openei.org/submissions/6179)
+[![DOI](https://img.shields.io/badge/Data%20DOI-10.25984%2F2441306-blue)](https://doi.org/10.25984/2441306)
 
 </div>
 
@@ -48,15 +49,17 @@ The full comparison table is available in [`results/final_r2_table.csv`](results
 
 ## Data
 
-The experiments use the OEDI 6179 floating photovoltaic dataset released by the Florida Solar Energy Center under CC-BY 4.0.
+The experiments use the **High-Resolution Floating Solar PV Data** dataset in OEDI submission 6179, released by the University of Central Florida - Florida Solar Energy Center under CC BY 4.0.
 
 - Dataset page: <https://data.openei.org/submissions/6179>
+- DOI: <https://doi.org/10.25984/2441306>
 - Site used in the paper: Altamonte main floating-PV site
 - Prediction target: four-inverter total AC power
 - Inputs: 3 irradiance channels, 5 meteorological channels, and 3 water-temperature channels
 - Physics supervision: mean module temperature from 15 module-temperature channels
 
 See [`docs/data.md`](docs/data.md) for the exact field mapping and preprocessing contract.
+See [`docs/citation.md`](docs/citation.md) for BibTeX entries.
 
 ## Quick Start
 

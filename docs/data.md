@@ -1,8 +1,11 @@
 # Data
 
-This repository does not redistribute the raw OEDI file. The data are publicly available from OEDI 6179 under CC-BY 4.0.
+This repository does not redistribute the raw OEDI file. The data are publicly available from OEDI 6179 under CC BY 4.0.
 
 - Source: <https://data.openei.org/submissions/6179>
+- DOI: <https://doi.org/10.25984/2441306>
+- Dataset title: High-Resolution Floating Solar PV Data
+- Data publisher: University of Central Florida - Florida Solar Energy Center
 - Project: Floating Photovoltaic System Performance and Reliability
 - Site used here: Altamonte main site
 - Native cadence: 5 min
