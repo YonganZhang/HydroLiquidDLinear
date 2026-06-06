@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydroliquid-dlinear"
+version = "0.1.0"
+description = "HydroLiquidDLinear for edge-oriented floating photovoltaic short-term power forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.0",
+  "torch>=2.1",
+  "ncps>=0.0.2",
+  "scipy>=1.11",
+  "scikit-learn>=1.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

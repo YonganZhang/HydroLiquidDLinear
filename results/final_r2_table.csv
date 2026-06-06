@@ -1,0 +1,13 @@
+model,display_name,r2_1h,r2_6h,rmse_1h,rmse_6h,rmse_avg,n_params
+HydroLiquidDLinear(k9),HydroLiquidDLinear (Ours),0.7286,0.5034,95.1900,128.4400,111.81,14271
+small_nophys(k9),HydroLiquidDLinear w/o physics regulariser,0.7150,0.5118,97.4996,127.3446,112.42,14412
+bilstm(L2 d0.4),"BiLSTM (2L, dropout 0.4)",0.6942,0.3445,100.97,147.10,124.03,325154
+informer,Informer,0.7487,0.4204,91.5647,138.5988,115.08,332546
+lstm(L2 d0.3),"LSTM (2L, dropout 0.3)",0.6688,0.3536,105.10,146.40,125.75,125858
+dlinear,DLinear,0.6585,0.4922,106.7674,129.8403,118.30,2116
+tft,Temporal Fusion Transformer (TFT),0.7049,0.4180,99.0782,139.0577,119.07,414602
+vanilla_cfc,Vanilla CfC (Closed-form Continuous-time),0.7231,0.3664,96.1437,145.0957,120.62,72866
+patchtst,PatchTST,0.6667,0.4438,105.4727,135.9367,120.70,416642
+itransformer,iTransformer,0.6970,0.3886,100.5200,142.5520,121.54,452098
+nbeats,N-BEATS,0.6671,0.3927,105.3679,141.9767,123.67,556854
+tcn,Temporal Convolutional Network (TCN),0.7087,0.3140,98.5398,150.8919,124.72,178274
